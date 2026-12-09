@@ -1,0 +1,33 @@
+KB TIPU POS — CLIENT PC SETUP
+==============================
+
+1. Copy KB_TIPU_FINAL_ONE_CLICK.bat to the client Desktop.
+2. Install Python 3.10 or newer from https://www.python.org/downloads/windows/
+   During installation, enable: Add Python to PATH.
+3. Right-click KB_TIPU_FINAL_ONE_CLICK.bat and select Run as administrator.
+4. Approve the Windows security prompt.
+5. The first launch needs internet once to install Flask. Later use can be offline.
+6. The browser opens at the admin login screen.
+
+Login:
+Username: admin
+Password: admin123
+
+After login:
+- Add real waiters under Waiters.
+- Check/edit prices and add items under Menu.
+- Use New Order for Dine In or Takeaway orders.
+- Click an order number to see read-only item details.
+- Use New Day after the previous business date is finished.
+- Use History to view previous business dates.
+
+Database location:
+C:\Users\<WindowsUser>\AppData\Local\KB_TIPU_FINAL_DAILY_2026
+
+Important:
+- Use only KB_TIPU_FINAL_ONE_CLICK.bat from this bundle.
+- Close older POS launchers and old black server windows first.
+- Do not delete or move the database folder.
+- Saved orders remain stored if the laptop is accidentally turned off.
+- An order that was not saved before shutdown cannot be recovered.
+- No backup feature is included, according to the client requirement.
