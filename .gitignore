@@ -1,0 +1,12 @@
+# Local runtime and restaurant data
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
